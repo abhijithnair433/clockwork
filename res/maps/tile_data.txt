@@ -1,0 +1,10 @@
+bush.png
+false
+grass.png
+false
+sand.png
+false
+wall.png
+false
+water.png
+false
